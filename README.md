@@ -37,56 +37,31 @@ The dashboard helps answer important business questions:
 \---
 
 
+## 📸 Dashboard Preview
 
-\## 📸 Dashboard Preview
+### Sales Dashboard
 
+![Sales Dashboard](sales_dashboard.png)
 
+### Product A Trend
 
-\### Sales Dashboard
+![Product A Trend](charts/Product_A_Trend.png)
 
+### All Products Trend
 
+![All Products Trend](charts/All_Products_Trend.png)
 
-!\[Sales Dashboard](sales\_dashboard.png)
+### Market Share Analysis
 
+![Market Share Analysis](charts/Market_Share_May.png)
 
+### Monthly Sales Comparison
 
-\### Product A Trend
+![Monthly Sales Comparison](charts/May_Comparison.png)
 
+### Stacked Sales Analysis
 
-
-!\[Product A Trend](charts/Product\_A\_Trend.png)
-
-
-
-\### All Products Trend
-
-
-
-!\[All Products Trend](charts/All\_Products\_Trend.png)
-
-
-
-\### Market Share Analysis
-
-
-
-!\[Market Share](charts/Market\_Share\_May.png)
-
-
-
-\### Monthly Sales Comparison
-
-
-
-!\[Monthly Comparison](charts/May\_Comparison.png)
-
-
-
-\### Stacked Sales Analysis
-
-
-
-!\[Stacked Sales](stacked\_sales.png)
+![Stacked Sales Analysis](stacked_sales.png)
 
 
 
